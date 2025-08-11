@@ -1,4 +1,4 @@
 $(document).ready(function(){
-    //barra lateral mobiles
+    // Barra lateral mobiles
     $('.sidenav').sidenav();
 });
