@@ -59,7 +59,7 @@
                     <a href="<?php echo $_SESSION['home'] ?>admin/noticias" title="Noticias">Noticias</a>
                 </li>
             <?php } ?>
-            <?php if ($_SESSION['noticias'] == 1) { ?>
+            <?php if ($_SESSION['usuarios'] == 1) { ?>
                 <li>
                     <a href="<?php echo $_SESSION['home'] ?>admin/usuarios" title="Usuarios">Usuarios</a>
                 </li>
@@ -71,10 +71,10 @@
 
     <?php } ?>
 
-    <?php if (isset($_SESSION['sensaje'])) { ?>
+    <?php if (isset($_SESSION['mensaje'])) { ?>
 
         <input type="hidden" name="tipo-mensaje" value="<?php echo $_SESSION["mensaje"]['tipo'] ?>">
-        <input type="hidden" name="texto-mensaje" value="<?php echo $_SESSION["mensaje"]['tipo'] ?>">
+        <input type="hidden" name="texto-mensaje" value="<?php echo $_SESSION["mensaje"]['texto'] ?>">
 
         <!-- Borro mensaxes -->
         <?php unset($_SESSION["mensaje"]) ?>

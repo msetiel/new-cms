@@ -7,7 +7,7 @@
     <meta name="description" content="a site description">
     <meta name="keywords" content="keys, to, seo">
     <meta name="author" content="setiel">
-    <title>Convocatoria para desenvolvedor web</title>
+    <title>Contacto</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
 

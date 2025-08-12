@@ -11,7 +11,7 @@ body {
 }
 
 nav {
-    background-color: #333;
+    background-color:#7e3b64;
     box-shadow: none;
     -webkit-box-shadow:none;
     padding: 0 2rem;
@@ -41,7 +41,7 @@ header h2 {
 }
 
 footer {
-    background-color: #333;
+    background-color:#7e3b64;
     color: #fff;
     padding: 1rem 0;
 

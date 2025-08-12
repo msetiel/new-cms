@@ -49,20 +49,20 @@
                             <i class="material-icons <?php echo $color ?>">home</i>
                         </a>
                         <a href="#" class="activator" title="Borrar"><i class="material-icons">delete</i></a>
-                        <!-- Confirmación de borrado -->
-                        <div class="card-reveal">
-                            <span class="card-title grey-text text-darken-4">Borrar noticia <i class="material-icons right">close</i></span>
-
-                            <p>Estás seguro de que queres eliminar definitivamente ao noticia <strong><?php echo $row->noticia; ?></strong>?</p>
-                            Esta acción non se pode desfacer!
-
-                            <a href="<?php echo $_SESSION['home'] . 'admin/noticias/borrar/' . $row->id; ?>" title="Borrar">
-                                <button class="btn waves-effects waves-light" type="button">Borrar
-                                    <i class="material-icons right">delete</i>
-                                </button>
-                            </a>
-                        </div>
                     </div>
+                </div>
+                <!-- Confirmación de borrado -->
+                <div class="card-reveal">
+                    <span class="card-title grey-text text-darken-4">Borrar noticia <i class="material-icons right">close</i></span>
+
+                    <p>Estás seguro de que queres eliminar definitivamente ao noticia <strong><?php echo $row->titulo; ?></strong>?</p>
+                    Esta acción non se pode desfacer!
+
+                    <a href="<?php echo $_SESSION['home'] . 'admin/noticias/borrar/' . $row->id; ?>" title="Borrar">
+                        <button class="btn waves-effects waves-light" type="button">Borrar
+                            <i class="material-icons right">delete</i>
+                        </button>
+                    </a>
                 </div>
             </div>
         </article>
